@@ -1,38 +1,23 @@
 <div align="center">
 
-# ⚡ BSSE2001: System Commands
-### *The Next-Gen Interactive Learning Vault, Solved Practical Question Bank & Linux Masterclass*
+<img src="./assets/hero.svg" width="100%" alt="BSSE2001: System Commands"/>
 
-<br/>
+<a href="https://github.com/chilkotikartik/System-Commands"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=800&color=00FF9C&center=true&vCenter=true&width=780&height=42&lines=BSSE2001%3A%20System%20Commands%20%E2%80%94%20Open%20Source%20%C2%B7%20Full-Stack%20%C2%B7%20GitHub%3BInteractive%20Linux%20%26%20Bash%20learning%20vault%20and%20solved%20practical%20bank%3BClean%20Architecture%20%C2%B7%20Automated%20Setup%20%C2%B7%20Production%20Ready" alt="BSSE2001: System Commands animated summary"/></a>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&height=50&lines=Master+Linux+CLI+%26+Bash+Scripting+%F0%9F%90%A7;BSSE2001+System+Commands+Study+Vault+%E2%9A%A1;Interactive+Notes+%2B+Solved+Question+Bank+%F0%9F%93%9D;Purely+For+Learning+%26+Peer+Study+Purposes+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
-
-<br/>
-
-[![Educational Purpose](https://img.shields.io/badge/Purpose-Peer_Learning_%26_Self_Study-8B0000?style=for-the-badge&logo=open-access&logoColor=white)](#-educational-purpose--disclaimer)
-[![Course Focus](https://img.shields.io/badge/Course-BSSE2001-blue?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/chilkotiKartik/System-Commands)
-[![Linux](https://img.shields.io/badge/Linux-Terminal_Power-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/chilkotiKartik/System-Commands)
-[![Bash](https://img.shields.io/badge/Bash-Scripting_Mastery-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/chilkotiKartik/System-Commands)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](./LICENSE)
-
-<br/>
-
-[📢 Educational Purpose](#-educational-purpose--disclaimer) • [💡 Learning Philosophy](#-innovative-learning-philosophy) • [🗺️ Curriculum Roadmap](#-curriculum--weekly-roadmap) • [🚀 Week 01 Vault](#-week-01-deep-dive) • [⚡ Interactive Matrix](#-core-command-matrix) • [📜 License](#-license--copyright)
-
----
+<img src="https://img.shields.io/badge/Open%20Source-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="Open Source"/> <img src="https://img.shields.io/badge/Full-Stack-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="Full-Stack"/> <img src="https://img.shields.io/badge/GitHub-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="GitHub"/>
 
 </div>
 
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
 > [!IMPORTANT]
-> ### 📢 Educational Purpose & Disclaimer
-> **This repository is an independent, open-source student study guide created strictly for personal education, peer learning, and self-study purposes.**  
+> ### Educational Purpose & Disclaimer
+> **This repository is an independent, open-source student study guide created strictly for personal education, peer learning, and self-study purposes.**
 > It is **NOT** an official publication, nor affiliated with or endorsed by any educational institution. All code samples, problem walk-throughs, diagrams, and notes are curated to help students build intuition and command-line fluency.
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 💡 Innovative Learning Philosophy
+## Innovative Learning Philosophy
 
 Traditional Linux documentation is often dry and disconnected from practical problem-solving. This repository is built around three core pillars:
 
@@ -51,9 +36,9 @@ Traditional Linux documentation is often dry and disconnected from practical pro
 2. **Real Problem-Solving Vault:** Solved question banks featuring command breakdowns, exact one-liners, and common trap explanations.
 3. **Modular & Interactive:** Each week is structured as a self-contained learning module with direct indexes, cheat sheets, and terminal experiments.
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 📁 Repository Blueprint
+## Repository Blueprint
 
 ```
 📁 System-Commands/
@@ -71,35 +56,35 @@ Traditional Linux documentation is often dry and disconnected from practical pro
 └── 📄 README.md                                        # Master repository index
 ```
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🗺️ Curriculum & Weekly Roadmap
+## Curriculum & Weekly Roadmap
 
 | Week | Focus Topic | Notes | Practice & Solutions | Status |
 | :---: | :--- | :---: | :---: | :---: |
-| **01** | **Linux Architecture, Navigation, Wildcards & Permissions** | [📘 Notes](./Week-01/Week1_Interactive_Notes.md) | [🎯 Solved Qs](./Week-01/Week1_Bash_Practical_Questions_Solutions.md) | `✅ Completed` |
-| **02** | Text Filters, Regex (`grep`, `sed`, `awk`, `cut`, `sort`) | — | — | `🔄 Upcoming` |
-| **03** | Shell Scripting, Variables, Loops & Conditionals | — | — | `🔄 Upcoming` |
-| **04** | Process Management, Signals & Job Control (`kill`, `ps`, `cron`) | — | — | `🔄 Upcoming` |
-| **05** | Inodes, Links (`ln`), Storage & Archival (`tar`, `gzip`) | — | — | `🔄 Upcoming` |
-| **06** | Network Protocols & Data Ingestion (`curl`, `wget`, `ssh`) | — | — | `🔄 Upcoming` |
+| **01** | **Linux Architecture, Navigation, Wildcards & Permissions** | [ Notes](./Week-01/Week1_Interactive_Notes.md) | [ Solved Qs](./Week-01/Week1_Bash_Practical_Questions_Solutions.md) | ` Completed` |
+| **02** | Text Filters, Regex (`grep`, `sed`, `awk`, `cut`, `sort`) | — | — | ` Upcoming` |
+| **03** | Shell Scripting, Variables, Loops & Conditionals | — | — | ` Upcoming` |
+| **04** | Process Management, Signals & Job Control (`kill`, `ps`, `cron`) | — | — | ` Upcoming` |
+| **05** | Inodes, Links (`ln`), Storage & Archival (`tar`, `gzip`) | — | — | ` Upcoming` |
+| **06** | Network Protocols & Data Ingestion (`curl`, `wget`, `ssh`) | — | — | ` Upcoming` |
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🚀 Week 01 Deep-Dive
+## Week 01 Deep-Dive
 
 <details open>
-<summary><b>📂 Click to expand Week 01 Highlights & Solved Problems</b></summary>
+<summary><b> Click to expand Week 01 Highlights & Solved Problems</b></summary>
 <br/>
 
-### 📌 Core Concepts Mastered:
+### Core Concepts Mastered:
 - **Path Resolution:** Absolute (`/level1/level2`) vs Relative (`../level2`, `./script.sh`).
 - **File & Directory Mechanics:** `mv`, `cp`, `touch`, `mkdir -p`, `rm -rf`.
 - **Pattern Matching (Globbing):** `*` (zero or more chars), `?` (single char), `[a-z]` (ranges).
 - **MIME & Header Inspection:** `file *` (determines binary vs ASCII types independent of extension).
 - **Security & Octal Math:** User, Group, Others permissions computation.
 
-### 🎯 Fast Problem Solver Index:
+### Fast Problem Solver Index:
 
 | Problem Target | One-Liner Command | Core Concept |
 | :--- | :--- | :--- |
@@ -115,9 +100,9 @@ Traditional Linux documentation is often dry and disconnected from practical pro
 
 </details>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## ⚡ Core Command Matrix
+## Core Command Matrix
 
 ```bash
 # 🧭 1. Navigation & Path Resolution
@@ -145,9 +130,9 @@ chmod 644 config.json    # Owner: rw- (6) | Group: r-- (4) | Others: r-- (4)
 chmod 700 id_rsa         # Owner: rwx (7) | Group: --- (0) | Others: --- (0)
 ```
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 💻 Interactive Terminal Sandbox Preview
+## Interactive Terminal Sandbox Preview
 
 ```
 ┌──(scholar㉿linux-box)-[~/System-Commands]
@@ -168,9 +153,9 @@ Your branch is up to date with 'origin/main'.
 1 directory, 5 files
 ```
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🤝 Contributing & Community
+## Contributing & Community
 
 We believe in open, peer-to-peer knowledge sharing! Have a cleaner one-liner or alternative practice problem?
 
@@ -180,9 +165,9 @@ We believe in open, peer-to-peer knowledge sharing! Have a cleaner one-liner or 
 4. **Push** to branch: `git push origin feature/Week02Solutions`
 5. **Open** a Pull Request!
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 📜 License & Copyright
+## License & Copyright
 
 Distributed under the **MIT License**. See [`LICENSE`](./LICENSE) for full legal text and permissions.
 
@@ -194,13 +179,21 @@ of this study repository and associated documentation files to use, study,
 copy, modify, merge, and distribute for educational and non-commercial purposes.
 ```
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
-### 🌟 Made with ❤️ for Open Learning
+### Made with for Open Learning
 *Dedicated to mastering Linux, Bash, and Systems Engineering.*
 
 ⭐ **Star this repo to support open peer learning!**
+
+</div>
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E14,50:00B4FF,100:00FF9C&height=115&section=footer&text=BSSE2001%3A%20SYSTEM%20COMMANDS%20%C2%B7%20KARTIK%20CHILKOTI&fontSize=16&fontColor=E2E8F0&fontAlignY=70&animation=fadeIn" width="100%" alt="Footer"/>
 
 </div>
